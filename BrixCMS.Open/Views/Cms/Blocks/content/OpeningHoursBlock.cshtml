@@ -1,0 +1,111 @@
+@using BrixCMS.Open.Models.Blocks
+@model OpeningHoursBlock
+
+@{
+    var openColor    = Model.OpenColor?.Value   ?? "#16a34a";
+    var closedColor  = Model.ClosedColor?.Value ?? "#dc2626";
+    var highlight    = Model.HighlightToday?.IsTrue ?? true;
+    var closedLabel  = Model.ClosedLabel?.Value    ?? "Closed";
+    var nowOpenLbl   = Model.NowOpenLabel?.Value   ?? "We're open now!";
+    var nowClosedLbl = Model.NowClosedLabel?.Value ?? "We're closed right now";
+
+    // Build rows from individual fields (no JSON needed)
+    var schedule = new[]
+    {
+        new { Day = "Monday",    Open = Model.MondayOpen?.Value    ?? "", Close = Model.MondayClose?.Value    ?? "" },
+        new { Day = "Tuesday",   Open = Model.TuesdayOpen?.Value   ?? "", Close = Model.TuesdayClose?.Value   ?? "" },
+        new { Day = "Wednesday", Open = Model.WednesdayOpen?.Value ?? "", Close = Model.WednesdayClose?.Value ?? "" },
+        new { Day = "Thursday",  Open = Model.ThursdayOpen?.Value  ?? "", Close = Model.ThursdayClose?.Value  ?? "" },
+        new { Day = "Friday",    Open = Model.FridayOpen?.Value    ?? "", Close = Model.FridayClose?.Value    ?? "" },
+        new { Day = "Saturday",  Open = Model.SaturdayOpen?.Value  ?? "", Close = Model.SaturdayClose?.Value  ?? "" },
+        new { Day = "Sunday",    Open = Model.SundayOpen?.Value    ?? "", Close = Model.SundayClose?.Value    ?? "" },
+    };
+
+    var todayName = DateTime.Now.DayOfWeek.ToString();
+
+    // Build the JSON structure needed for the Alpine.js live status check
+    var rowsJson = System.Text.Json.JsonSerializer.Serialize(
+        schedule.Select(r => new { day = r.Day, open = r.Open, close = r.Close })
+    );
+}
+
+<section class="w-full py-12 px-4">
+    <div class="max-w-lg mx-auto">
+        @if (!string.IsNullOrEmpty(Model.Title?.Value))
+        {
+            <h2 class="text-2xl font-bold text-gray-900 mb-6 text-center">@Model.Title.Value</h2>
+        }
+
+        <div class="rounded-xl border border-gray-200 overflow-hidden shadow-sm">
+            <table class="w-full text-sm">
+                <tbody>
+                    @foreach (var row in schedule)
+                    {
+                        var isToday  = highlight && string.Equals(row.Day, todayName, StringComparison.OrdinalIgnoreCase);
+                        var isClosed = string.IsNullOrEmpty(row.Open) || string.IsNullOrEmpty(row.Close);
+                        var rowBg    = isToday ? "bg-gray-50" : "bg-white";
+                        var dayW     = isToday ? "font-bold"  : "font-medium";
+
+                        <tr class="@rowBg border-b border-gray-100 last:border-0">
+                            <td class="px-5 py-3 @dayW text-gray-800 w-36">
+                                @row.Day
+                                @if (isToday)
+                                {
+                                    <span class="ml-1 text-xs font-normal text-gray-400">(today)</span>
+                                }
+                            </td>
+                            <td class="px-5 py-3 text-right">
+                                @if (isClosed)
+                                {
+                                    <span class="font-semibold" style="color:@closedColor;">@closedLabel</span>
+                                }
+                                else
+                                {
+                                    <span class="text-gray-700">@row.Open &ndash; @row.Close</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <p class="mt-4 text-center text-sm font-semibold"
+           @* JSON literals, HTML-encoded by Razor: the browser decodes the attribute, then Alpine
+              parses proper JS strings. The old Replace("'", "\\'") + Html.Raw let a label close
+              the attribute (and the raw JSON's own double quotes already did). *@
+           x-data="openingHoursStatus(@rowsJson, @System.Text.Json.JsonSerializer.Serialize(nowOpenLbl), @System.Text.Json.JsonSerializer.Serialize(nowClosedLbl), @System.Text.Json.JsonSerializer.Serialize(openColor), @System.Text.Json.JsonSerializer.Serialize(closedColor))"
+           x-init="check()"
+           :style="'color:' + color"
+           x-text="label">
+        </p>
+    </div>
+</section>
+
+<script>
+document.addEventListener('alpine:init', () => {
+    Alpine.data('openingHoursStatus', (rows, openLbl, closedLbl, openColor, closedColor) => ({
+        label: '',
+        color: closedColor,
+        check() {
+            const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+            const now  = new Date();
+            const todayName = days[now.getDay()];
+            const row = rows.find(r => r.day?.toLowerCase() === todayName.toLowerCase());
+            if (!row || !row.open || !row.close) {
+                this.label = closedLbl; this.color = closedColor; return;
+            }
+            const [oh, om] = row.open.split(':').map(Number);
+            const [ch, cm] = row.close.split(':').map(Number);
+            const cur   = now.getHours() * 60 + now.getMinutes();
+            const open  = oh * 60 + om;
+            const close = ch * 60 + cm;
+            if (cur >= open && cur < close) {
+                this.label = openLbl;  this.color = openColor;
+            } else {
+                this.label = closedLbl; this.color = closedColor;
+            }
+        }
+    }));
+});
+</script>
