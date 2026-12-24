@@ -334,9 +334,9 @@ SQLite / SQL Server / PostgreSQL	✅	✅
 Figma import	—	✅
 AI page generator	—	✅
 E-commerce (Stripe)	—	✅
-White-label (remove attribution)	—	✅
+White-label admin panel	—	✅
 Priority support	—	✅
-BrixCMS Pro →
+BrixCMS Pro is in development and not available yet.
 
 Security Notes
 Passwords: PBKDF2-SHA256, 100,000 iterations
@@ -351,4 +351,4 @@ If BrixCMS saves you time, please **[star us on GitHub](https://github.com/Lears
 [![Star on GitHub](https://img.shields.io/github/stars/Learsi23/BrixCMS?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=22c55e)](https://github.com/Learsi23/BrixCMS/stargazers)
 
 ## License
-MIT — free to use, modify, and distribute. Attribution required in the OSS version (footer bar). Remove it by upgrading to BrixCMS Pro.
+MIT — free to use, modify, and distribute, including commercially. Keep the copyright and license notice in copies of the code. The "BrixCMS" credit in the site footer is appreciated, not required.

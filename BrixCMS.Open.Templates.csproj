@@ -31,10 +31,9 @@ Create a new site:
 
 Also available in Visual Studio 2022: New Project → search "BrixCMS".
 
-Docs: https://github.com/Learsi23/BrixCMS
-Pro: https://brixc-ms.com</Description>
+Docs: https://github.com/Learsi23/BrixCMS</Description>
     <PackageTags>cms;content-management;content-management-system;headless-cms;dotnet-cms;aspnetcore-cms;blazor-cms;net10;dotnet-new;template;page-builder;visual-editor;block-editor;ai-chatbot;ollama;gemini;sqlite;self-hosted;open-source;brixcms;aspnetcore;blazor;headless;mvc;web-cms;dotnet10</PackageTags>
-    <PackageProjectUrl>https://brixc-ms.com</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/Learsi23/BrixCMS</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Learsi23/BrixCMS</RepositoryUrl>

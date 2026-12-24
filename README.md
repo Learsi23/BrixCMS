@@ -419,10 +419,10 @@ BrixCMS.Open/
 | Figma import | — | ✅ |
 | AI page generator | — | ✅ |
 | E-commerce (Stripe) | — | ✅ |
-| White-label (remove attribution) | — | ✅ |
+| White-label admin panel | — | ✅ |
 | Priority support | — | ✅ |
 
-[BrixCMS Pro →](https://brixc-ms.com)
+BrixCMS Pro is in development and not available yet.
 
 ---
 
@@ -478,4 +478,5 @@ You can also help by:
 
 ## License
 
-MIT — free to use, modify, and distribute. Attribution required in the OSS version (footer bar). Remove it by upgrading to [BrixCMS Pro](https://brixc-ms.com).
+MIT — free to use, modify, and distribute, including commercially. Keep the copyright and license notice in copies of the code. The "BrixCMS" credit in the site footer is appreciated, not required.
+

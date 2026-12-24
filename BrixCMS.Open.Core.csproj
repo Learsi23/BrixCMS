@@ -76,10 +76,9 @@ WHAT YOU GET
 ✅ Rate limiting, CSRF, security headers out of the box
 ✅ MIT license
 
-GitHub: https://github.com/Learsi23/BrixCMS
-Pro / Docs: https://brixc-ms.com</Description>
+GitHub: https://github.com/Learsi23/BrixCMS</Description>
     <PackageTags>cms;content-management;content-management-system;headless-cms;dotnet-cms;aspnetcore-cms;blazor-cms;net10;page-builder;visual-editor;block-editor;ai-chatbot;ollama;gemini;sqlite;self-hosted;open-source;brixcms;aspnetcore;blazor;headless;content-api;dotnet10;web-cms;blocks</PackageTags>
-    <PackageProjectUrl>https://brixc-ms.com</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/Learsi23/BrixCMS</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Learsi23/BrixCMS</RepositoryUrl>
