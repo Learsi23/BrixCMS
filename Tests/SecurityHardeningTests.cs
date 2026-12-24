@@ -147,6 +147,20 @@ public class SecurityHardeningTests
         Assert.True(result.GetPixel(10, 35).Blue > 200, "the right side must end up at the bottom");
     }
 
+    [Fact]
+    public void PlaceholderKey_IsNotRewrittenByTheTemplateEngine()
+    {
+        // template.json replaces this text everywhere, so it may only appear whole in appsettings.json.
+        var root = new DirectoryInfo(AppContext.BaseDirectory);
+        while (root != null && !File.Exists(Path.Combine(root.FullName, "BrixCMS.Open.Templates.csproj"))) root = root.Parent;
+        Assert.NotNull(root);
+
+        var source = File.ReadAllText(Path.Combine(root.FullName, "BrixCMS.Open", "Services", "EncryptionService.cs"));
+        Assert.DoesNotContain(EncryptionService.PlaceholderKey, source);
+        Assert.Contains(EncryptionService.PlaceholderKey,
+            File.ReadAllText(Path.Combine(root.FullName, "BrixCMS.Open", "appsettings.json")));
+    }
+
     private static byte[] Png(int width, int height)
     {
         using var bitmap = new SKBitmap(width, height);

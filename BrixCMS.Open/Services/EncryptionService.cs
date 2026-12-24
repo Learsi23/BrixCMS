@@ -7,7 +7,9 @@ namespace BrixCMS.Open.Services;
 public class EncryptionService
 {
     /// <summary>The value shipped in appsettings.json — public, so it protects nothing.</summary>
-    public const string PlaceholderKey = "BRIX_ENCRYPTION_KEY_PLACEHOLDER";
+    // Split in two on purpose: "dotnet new" replaces the whole text with a generated key in every file,
+    // and doing that here would make a new site refuse its own valid key outside Development.
+    public const string PlaceholderKey = "BRIX_ENCRYPTION_KEY" + "_PLACEHOLDER";
     private const int MinKeyLength = 32;
 
     private readonly byte[] _key;
