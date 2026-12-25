@@ -1,0 +1,311 @@
+{
+  "siteName": "Casa Limón",
+  "sample": true,
+  "colors": {
+    "background": "#FBF6EC",
+    "text": "#2B2A22",
+    "footerBackground": "#38432A",
+    "footerText": "#F1E9D6"
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "description": "Mediterranean food by the sea.",
+      "image": "/images/templates/restaurant/hero.svg",
+      "background": "#FBF6EC",
+      "font": "Playfair Display",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Title": "Sun, sea and lemon",
+            "TitleSize": "clamp(2.25rem, 6vw, 4rem)",
+            "Subtitle": "We cook what the market has today.",
+            "SubtitleColor": "#F1E9D6",
+            "Background": "/images/templates/restaurant/hero.svg",
+            "BackgroundColor": "#38432A",
+            "BackgroundPosition": "center",
+            "OverlayColor": "#1E2616",
+            "OverlayOpacity": "0.45",
+            "TextAlign": "left",
+            "Height": "half-screen",
+            "ButtonText": "See the menu",
+            "ButtonUrl": "/menu",
+            "ButtonColor": "#F2C230",
+            "ButtonTextColor": "#2B2A22",
+            "ShowGridPattern": "false",
+            "TitleAlignment": "left",
+            "SubtitleAlignment": "left",
+            "ButtonsAlignment": "left"
+          }
+        },
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "Gap": "gap-8",
+            "PaddingY": "4rem",
+            "Title": "Favourites",
+            "TitleColor": "#2B2A22",
+            "TitleSize": "2.25rem",
+            "HeaderTextAlign": "center"
+          },
+          "children": [
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/restaurant/pasta.svg",
+                  "Height": "240"
+                },
+                "Title": "Pasta al pomodoro",
+                "Description": "Fresh pasta, slow tomatoes and basil.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#B04A24",
+                "HoverColor": "#B04A24",
+                "TextAlign": "left",
+                "Badge": "€14"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/restaurant/fish.svg",
+                  "Height": "240"
+                },
+                "Title": "Grilled sea bream",
+                "Description": "Whole fish with lemon and herbs.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#B04A24",
+                "HoverColor": "#B04A24",
+                "TextAlign": "left",
+                "Badge": "€21"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/restaurant/tart.svg",
+                  "Height": "240"
+                },
+                "Title": "Lemon tart",
+                "Description": "Our grandmother’s recipe, with meringue.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#B04A24",
+                "HoverColor": "#B04A24",
+                "TextAlign": "left",
+                "Badge": "€8"
+              }
+            }
+          ]
+        },
+        {
+          "type": "FlexibleImageTextBlock",
+          "data": {
+            "Image": "/images/templates/restaurant/room.svg",
+            "Layout": "image-right",
+            "Gap": "gap-12",
+            "BackgroundColor": "#F1E9D6",
+            "PaddingVertical": "py-16",
+            "ImageBorderRadius": "rounded-xl",
+            "ImageShadow": "shadow-none",
+            "Title": "Three windows and nine tables",
+            "TitleColor": "#2B2A22",
+            "TitleSize": "text-4xl",
+            "Text": "We opened Casa Limón because we missed long lunches. Come early for a table by the window, and stay as long as you like.",
+            "TextColor": "#5C584A",
+            "TextSize": "text-lg"
+          }
+        },
+        {
+          "type": "OpeningHoursBlock",
+          "data": {
+            "Title": "Opening hours",
+            "MondayOpen": "",
+            "MondayClose": "",
+            "TuesdayOpen": "12:00",
+            "TuesdayClose": "22:00",
+            "WednesdayOpen": "12:00",
+            "WednesdayClose": "22:00",
+            "ThursdayOpen": "12:00",
+            "ThursdayClose": "22:00",
+            "FridayOpen": "12:00",
+            "FridayClose": "23:00",
+            "SaturdayOpen": "12:00",
+            "SaturdayClose": "23:00",
+            "SundayOpen": "12:00",
+            "SundayClose": "17:00"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "32px"
+          }
+        },
+        {
+          "type": "CTABannerBlock",
+          "data": {
+            "Title": "Hungry?",
+            "Subtitle": "Write to us to book a table. We confirm by email.",
+            "BackgroundColor": "#B04A24",
+            "Btn1Text": "Book a table",
+            "Btn1Url": "/contact",
+            "Btn1TextColor": "#2B2A22",
+            "PaddingY": "4rem"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Menu",
+      "slug": "menu",
+      "description": "Starters, mains and desserts.",
+      "image": "/images/templates/restaurant/pasta.svg",
+      "background": "#FBF6EC",
+      "font": "Playfair Display",
+      "blocks": [
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "Menu",
+            "TitleColor": "#2B2A22",
+            "TitleSize": "3rem",
+            "TitleAlignment": "center",
+            "Subtitle": "Do you have an allergy? Tell us and we will help you choose.",
+            "SubtitleColor": "#5C584A",
+            "SubtitleAlignment": "center",
+            "Padding": "4rem 1.5rem 1.5rem"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "Starters",
+            "TitleColor": "#2B2A22",
+            "TitleSize": "1.75rem",
+            "TitleWeight": "700",
+            "TitleAlignment": "center",
+            "Padding": "2rem 1.5rem 0.5rem"
+          }
+        },
+        {
+          "type": "TableBlock",
+          "data": {
+            "TableData": "Dish | What is in it | Price\nOlives and bread | Marinated olives, sourdough, olive oil | €6\nBurrata | Tomato, peach, basil | €11\nFried calamari | Lemon mayonnaise | €12",
+            "Style": "minimal",
+            "HeaderBackground": "#FBF6EC",
+            "HeaderColor": "#5C584A",
+            "CellColor": "#2B2A22",
+            "RowBackground": "#FBF6EC",
+            "RowAlternateBackground": "#FBF6EC",
+            "BorderColor": "#E2D8C0",
+            "CellPadding": "14px"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "Mains",
+            "TitleColor": "#2B2A22",
+            "TitleSize": "1.75rem",
+            "TitleWeight": "700",
+            "TitleAlignment": "center",
+            "Padding": "2rem 1.5rem 0.5rem"
+          }
+        },
+        {
+          "type": "TableBlock",
+          "data": {
+            "TableData": "Dish | What is in it | Price\nPasta al pomodoro | Fresh pasta, tomato, basil | €14\nGrilled sea bream | Lemon, herbs, potatoes | €21\nStuffed aubergine | Lentils, almonds, yoghurt | €16",
+            "Style": "minimal",
+            "HeaderBackground": "#FBF6EC",
+            "HeaderColor": "#5C584A",
+            "CellColor": "#2B2A22",
+            "RowBackground": "#FBF6EC",
+            "RowAlternateBackground": "#FBF6EC",
+            "BorderColor": "#E2D8C0",
+            "CellPadding": "14px"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "Desserts",
+            "TitleColor": "#2B2A22",
+            "TitleSize": "1.75rem",
+            "TitleWeight": "700",
+            "TitleAlignment": "center",
+            "Padding": "2rem 1.5rem 0.5rem"
+          }
+        },
+        {
+          "type": "TableBlock",
+          "data": {
+            "TableData": "Dish | What is in it | Price\nLemon tart | Lemon cream, meringue | €8\nOlive oil cake | Orange, whipped cream | €7",
+            "Style": "minimal",
+            "HeaderBackground": "#FBF6EC",
+            "HeaderColor": "#5C584A",
+            "CellColor": "#2B2A22",
+            "RowBackground": "#FBF6EC",
+            "RowAlternateBackground": "#FBF6EC",
+            "BorderColor": "#E2D8C0",
+            "CellPadding": "14px"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "48px"
+          }
+        },
+        {
+          "type": "CTABannerBlock",
+          "data": {
+            "Title": "Hungry?",
+            "Subtitle": "Write to us to book a table. We confirm by email.",
+            "BackgroundColor": "#B04A24",
+            "Btn1Text": "Book a table",
+            "Btn1Url": "/contact",
+            "Btn1TextColor": "#2B2A22",
+            "PaddingY": "4rem"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Contact",
+      "slug": "contact",
+      "description": "Book a table or ask us anything.",
+      "image": "",
+      "background": "#FBF6EC",
+      "font": "Playfair Display",
+      "blocks": [
+        {
+          "type": "ContactFormBlock",
+          "data": {
+            "Title": "Book a table",
+            "Text": "Send request",
+            "Color": "#B04A24",
+            "HoverColor": "#B04A24"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Body": "Write the day, the time and how many you are.<br>Harbour Street 1, Your City",
+            "BodyColor": "#5C584A",
+            "BodyAlignment": "center",
+            "Padding": "0 1.5rem 4rem"
+          }
+        }
+      ]
+    }
+  ]
+}

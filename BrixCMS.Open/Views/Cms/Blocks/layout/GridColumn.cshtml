@@ -111,7 +111,7 @@
     var titleSidaStyle = $"color:{Model.TitleSidaColor?.Value}; text-align:{(Model.TitleSidaAlign?.Value ?? "left")};";
     var titleWeight    = !string.IsNullOrWhiteSpace(Model.TitleWeight?.Value) ? Model.TitleWeight.Value : "900";
     var titleLineHeight = !string.IsNullOrWhiteSpace(Model.TitleLineHeight?.Value) ? Model.TitleLineHeight.Value : "1.2";
-    var titleStyle     = $"color:{Model.TitleColor?.Value}; font-weight:{titleWeight}; line-height:{titleLineHeight};";
+    var titleStyle     = $"color:{Model.TitleColor?.Value}; font-weight:{titleWeight}; line-height:{titleLineHeight};" + (string.IsNullOrWhiteSpace(Model.TitleSize?.Value) ? "" : $" font-size:{Model.TitleSize.Value};");
     var subtitleWeight = !string.IsNullOrWhiteSpace(Model.SubtitleWeight?.Value) ? Model.SubtitleWeight.Value : "normal";
     var subtitleStyle  = $"color:{Model.SubtitleColor?.Value}; font-weight:{subtitleWeight}; text-transform:uppercase; letter-spacing:0.08em;";
     var descWeight     = !string.IsNullOrWhiteSpace(Model.DescriptionWeight?.Value) ? Model.DescriptionWeight.Value : "400";

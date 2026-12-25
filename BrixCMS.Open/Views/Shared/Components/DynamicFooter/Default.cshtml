@@ -46,6 +46,8 @@
 
 <footer class="@Model.PaddingVertical" style="background-color: @Model.BackgroundColor; color: @Model.TextColor;">
     <div class="container mx-auto px-4">
+        @if (columns > 0)
+        {
         <div class="grid @gridClass @Model.ColumnsGap mb-8 justify-items-center text-center">
             @if (!string.IsNullOrEmpty(logoUrl))
             {
@@ -146,6 +148,7 @@
                 </div>
             }
         </div>
+        }
 
         @if (Model.ShowHorizontalLine)
         {
@@ -164,6 +167,13 @@
                     @Model.CopyrightText.
                 </p>
             </div>
+        }
+
+        @if (Model.ShowBuiltWith)
+        {
+            <p class="mt-2 text-center text-xs opacity-75">
+                <a href="https://brixstudiolabs.com" target="_blank" rel="noopener" class="hover:underline">Built with Brix</a>
+            </p>
         }
     </div>
 </footer>

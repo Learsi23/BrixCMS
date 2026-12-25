@@ -241,8 +241,8 @@ public static class BrixCmsExtensions
         try { AdminAuthService.BackfillSecurityStamps(db); }
         catch (Exception ex) { logger.LogWarning(ex, "Could not backfill AdminUsers.SecurityStamp"); }
 
-        // ── Seed demo pages on first run ──
-        BrixLandingSeeder.SeedIfEmpty(db);
+        // ── Starter site on first run ──
+        StarterSites.SeedIfEmpty(db, app.Configuration["StarterSite"]);
 
         // ── PDF ingestion ──
         var webRoot  = app.Environment.WebRootPath ?? "wwwroot";

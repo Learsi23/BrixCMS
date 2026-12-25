@@ -1,0 +1,386 @@
+{
+  "siteName": "Alex Rivera",
+  "sample": true,
+  "colors": {
+    "background": "#F7F5F2",
+    "text": "#16161A",
+    "footerBackground": "#16161A",
+    "footerText": "#E7E5E4"
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "description": "Selected design work by Alex Rivera.",
+      "image": "/images/templates/portfolio/project-3.svg",
+      "background": "#F7F5F2",
+      "font": "Inter",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Title": "I design brands and apps people remember.",
+            "TitleColor": "#16161A",
+            "TitleSize": "clamp(2.25rem, 6vw, 4rem)",
+            "Subtitle": "Alex Rivera, independent designer.",
+            "SubtitleColor": "#57534E",
+            "BackgroundColor": "#F7F5F2",
+            "TextAlign": "left",
+            "Height": "half-screen",
+            "ButtonText": "See my work",
+            "ButtonUrl": "/work",
+            "ButtonColor": "#16161A",
+            "ShowGridPattern": "false",
+            "TitleAlignment": "left",
+            "SubtitleAlignment": "left",
+            "ButtonsAlignment": "left"
+          }
+        },
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "Gap": "gap-8",
+            "PaddingY": "2rem",
+            "Title": "Selected work",
+            "TitleColor": "#16161A",
+            "TitleSize": "2rem"
+          },
+          "children": [
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/portfolio/project-1.svg",
+                  "Height": "320"
+                },
+                "Title": "Halfway Records",
+                "Description": "Logo, record sleeves and posters for a small music label.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#C93A1A",
+                "HoverColor": "#C93A1A",
+                "TextAlign": "left",
+                "Badge": "Branding"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/portfolio/project-2.svg",
+                  "Height": "320"
+                },
+                "Title": "Daybook",
+                "Description": "A calm planner app that shows one day at a time.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#C93A1A",
+                "HoverColor": "#C93A1A",
+                "TextAlign": "left",
+                "Badge": "App design"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/portfolio/project-3.svg",
+                  "Height": "320"
+                },
+                "Title": "Tessera Festival",
+                "Description": "A tile system used on tickets, signs and the stage.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#C93A1A",
+                "HoverColor": "#C93A1A",
+                "TextAlign": "left",
+                "Badge": "Pattern"
+              }
+            }
+          ]
+        },
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "PaddingY": "4rem",
+            "Title": "What I do",
+            "TitleColor": "#16161A",
+            "TitleSize": "2rem"
+          },
+          "children": [
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-shapes",
+                "LeftIconColor": "#C93A1A",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "Branding",
+                "TitleColor": "#16161A",
+                "Text": "Names, logos and the rules that keep them consistent.",
+                "TextColor": "#57534E",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            },
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-mobile-alt",
+                "LeftIconColor": "#C93A1A",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "Product design",
+                "TitleColor": "#16161A",
+                "Text": "From first sketch to screens your developers can build.",
+                "TextColor": "#57534E",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            },
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-pen-nib",
+                "LeftIconColor": "#C93A1A",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "Illustration",
+                "TitleColor": "#16161A",
+                "Text": "Posters, patterns and pictures with a clear idea.",
+                "TextColor": "#57534E",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            }
+          ]
+        },
+        {
+          "type": "CTABannerBlock",
+          "data": {
+            "Title": "Have a project in mind?",
+            "Subtitle": "Tell me what you need. I usually answer within two days.",
+            "BackgroundColor": "#16161A",
+            "Btn1Text": "Get in touch",
+            "Btn1Url": "/contact",
+            "Btn1BgColor": "#FF5A36",
+            "Btn1TextColor": "#16161A"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Work",
+      "slug": "work",
+      "description": "Branding, apps and posters.",
+      "image": "/images/templates/portfolio/project-1.svg",
+      "background": "#F7F5F2",
+      "font": "Inter",
+      "blocks": [
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "2",
+            "Gap": "gap-8",
+            "PaddingY": "4rem",
+            "Title": "Work",
+            "TitleColor": "#16161A",
+            "TitleSize": "3rem",
+            "Description": "A few projects I am proud of.",
+            "DescriptionColor": "#57534E"
+          },
+          "children": [
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/portfolio/project-1.svg",
+                  "Height": "320"
+                },
+                "Title": "Halfway Records",
+                "Description": "Logo, record sleeves and posters for a small music label.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#C93A1A",
+                "HoverColor": "#C93A1A",
+                "TextAlign": "left",
+                "Badge": "Branding"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/portfolio/project-2.svg",
+                  "Height": "320"
+                },
+                "Title": "Daybook",
+                "Description": "A calm planner app that shows one day at a time.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#C93A1A",
+                "HoverColor": "#C93A1A",
+                "TextAlign": "left",
+                "Badge": "App design"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/portfolio/project-3.svg",
+                  "Height": "320"
+                },
+                "Title": "Tessera Festival",
+                "Description": "A tile system used on tickets, signs and the stage.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#C93A1A",
+                "HoverColor": "#C93A1A",
+                "TextAlign": "left",
+                "Badge": "Pattern"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/portfolio/project-4.svg",
+                  "Height": "320"
+                },
+                "Title": "Loud Lines",
+                "Description": "A poster series about sound, printed in four colors.",
+                "ButtonText": "",
+                "TargetUrl": "",
+                "AccentColor": "#C93A1A",
+                "HoverColor": "#C93A1A",
+                "TextAlign": "left",
+                "Badge": "Poster"
+              }
+            }
+          ]
+        },
+        {
+          "type": "CTABannerBlock",
+          "data": {
+            "Title": "Have a project in mind?",
+            "Subtitle": "Tell me what you need. I usually answer within two days.",
+            "BackgroundColor": "#16161A",
+            "Btn1Text": "Get in touch",
+            "Btn1Url": "/contact",
+            "Btn1BgColor": "#FF5A36",
+            "Btn1TextColor": "#16161A"
+          }
+        }
+      ]
+    },
+    {
+      "title": "About",
+      "slug": "about",
+      "description": "Who I am and how I work.",
+      "image": "/images/templates/portfolio/portrait.svg",
+      "background": "#F7F5F2",
+      "font": "Inter",
+      "blocks": [
+        {
+          "type": "FlexibleImageTextBlock",
+          "data": {
+            "Image": "/images/templates/portfolio/portrait.svg",
+            "Layout": "image-left",
+            "Gap": "gap-12",
+            "PaddingVertical": "py-16",
+            "ImageBorderRadius": "rounded-xl",
+            "ImageShadow": "shadow-none",
+            "Title": "Hi, I am Alex",
+            "TitleColor": "#16161A",
+            "TitleSize": "text-4xl",
+            "SubTitle": "Independent designer",
+            "SubTitleColor": "#C93A1A",
+            "Text": "I help small teams look and feel like themselves. I work alone, so you always talk to the person doing the work.<br><br>I like clear ideas, few colors and projects where we can meet in person at least once.",
+            "TextColor": "#57534E",
+            "TextSize": "text-lg"
+          }
+        },
+        {
+          "type": "TimelineBlock",
+          "data": {
+            "Title": "How a project goes",
+            "TitleColor": "#16161A",
+            "ConnectorColor": "#C93A1A"
+          },
+          "children": [
+            {
+              "type": "TimelineItemBlock",
+              "data": {
+                "StepLabel": "Step 1",
+                "Icon": "fas fa-comments",
+                "Title": "Talk",
+                "Description": "We meet and I ask a lot of questions. You get a fixed price.",
+                "AccentColor": "#C93A1A"
+              }
+            },
+            {
+              "type": "TimelineItemBlock",
+              "data": {
+                "StepLabel": "Step 2",
+                "Icon": "fas fa-pencil",
+                "Title": "Sketch",
+                "Description": "I show two or three directions and we choose one together.",
+                "AccentColor": "#C93A1A"
+              }
+            },
+            {
+              "type": "TimelineItemBlock",
+              "data": {
+                "StepLabel": "Step 3",
+                "Icon": "fas fa-box-open",
+                "Title": "Deliver",
+                "Description": "You get all the files, and a short guide on how to use them.",
+                "AccentColor": "#C93A1A"
+              }
+            }
+          ]
+        },
+        {
+          "type": "CTABannerBlock",
+          "data": {
+            "Title": "Have a project in mind?",
+            "Subtitle": "Tell me what you need. I usually answer within two days.",
+            "BackgroundColor": "#16161A",
+            "Btn1Text": "Get in touch",
+            "Btn1Url": "/contact",
+            "Btn1BgColor": "#FF5A36",
+            "Btn1TextColor": "#16161A"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Contact",
+      "slug": "contact",
+      "description": "Tell me about your project.",
+      "image": "",
+      "background": "#F7F5F2",
+      "font": "Inter",
+      "blocks": [
+        {
+          "type": "ContactFormBlock",
+          "data": {
+            "Title": "Tell me about your project",
+            "Text": "Send",
+            "Color": "#16161A",
+            "HoverColor": "#16161A"
+          }
+        }
+      ]
+    }
+  ]
+}

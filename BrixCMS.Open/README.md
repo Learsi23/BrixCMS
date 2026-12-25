@@ -65,6 +65,8 @@ dotnet new install BrixCMS.Open.Templates
 dotnet new brixcms -n MyWebsite
 cd MyWebsite
 dotnet run
+Starter sites: add --StarterSite blank, portfolio, restaurant, shop or blog to choose what your site begins with. Texts and pictures are samples: change them in the admin panel.
+
 Option B — clone the repo
 git clone https://github.com/Learsi23/BrixCMS
 cd BrixCMS/BrixCMS.Open
@@ -313,7 +315,7 @@ Project Structure
 BrixCMS.Open/
 ├── Areas/Manager/          # Admin panel (login, pages, media, team, backup)
 ├── Components/             # Blazor components (chat UI, contact form, interactive blocks)
-├── Controllers/            # CMS, API, sitemap, landing
+├── Controllers/            # CMS, API, sitemap
 ├── Data/                   # EF Core context + entity models
 ├── Models/                 # 50+ block type definitions
 ├── Services/               # Auth, AI, PDF ingestion, email, encryption

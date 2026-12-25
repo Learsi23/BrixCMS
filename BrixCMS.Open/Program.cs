@@ -237,12 +237,6 @@ app.MapControllerRoute(
     name: "areas",
     pattern: "{area:exists}/{controller=Manager}/{action=Index}/{id?}");
 
-    // 4. BrixCMS Landing page (marketing / sales)
-    app.MapControllerRoute(
-        name: "landing",
-        pattern: "landing",
-        defaults: new { controller = "Landing", action = "Index" });
-
     // 5a. CMS catch-all — excludes blazor & api prefixes
     app.MapControllerRoute(
         name: "cms",
@@ -302,12 +296,9 @@ using (var scope = app.Services.CreateScope())
     };
     foreach (var col in newPageColumns)
         AddColumnIfNotExists(db.Database, dbProvider, "Pages", col.Key, col.Value);
-    // Mark the existing demo page as seed (applies to DBs created before this column existed)
-    try { db.Database.ExecuteSqlRaw("UPDATE Pages SET IsSeed = 1 WHERE Title = 'Home' AND IsSeed = 0 AND (SELECT COUNT(*) FROM Pages WHERE IsSeed = 0 AND IsPublished = 1) <= 1"); }
-    catch { }
 
-    // ── Seed BrixCMS landing page (first run) ──
-    BrixCMS.Open.Services.BrixLandingSeeder.SeedIfEmpty(db);
+    // ── Starter site (first run) ──
+    BrixCMS.Open.Services.StarterSites.SeedIfEmpty(db, builder.Configuration["StarterSite"]);
 
     // Manual migration: PageVersions table (full-page undo history)
     try

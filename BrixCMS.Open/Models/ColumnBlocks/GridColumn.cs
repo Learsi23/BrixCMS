@@ -76,6 +76,9 @@ namespace BrixCMS.Open.Models.ColumnBlocks
         [Field(Title = "Title Color")]
         public ColorField TitleColor { get; set; } = new();
 
+        [Field(Title = "Title Size", Placeholder = "2rem")]
+        public StringField TitleSize { get; set; } = new();
+
         [Field(Title = "Title Weight", Description = "Font weight (normal, bold, 400, 600, 700, 800, 900).", Placeholder = "normal, bold, 700, 800, 900")]
         public StringField TitleWeight { get; set; } = new() { Value = "900" };
 

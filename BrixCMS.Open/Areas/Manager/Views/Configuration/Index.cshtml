@@ -63,6 +63,12 @@
                     @* ── Logo fields ── *@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div class="md:col-span-2">
+                            <label class="block text-xs font-black text-gray-500 uppercase mb-2">Site name</label>
+                            <input type="text" name="NavbarSiteName" value="@nav.SiteName" placeholder="My site"
+                                   class="w-full px-3 py-2 text-sm border border-gray-200 rounded-lg" />
+                            <p class="text-xs text-gray-400 mt-1">Shown in the menu when there is no logo, and in the browser tab.</p>
+                        </div>
+                        <div class="md:col-span-2">
                             <label class="block text-xs font-black text-gray-500 uppercase mb-2">Logo URL</label>
                             <input type="text" name="NavbarLogo" value="@nav.Logo"
                                    placeholder="/images/logo.png or https://..."
@@ -92,7 +98,7 @@
                             <label class="block text-xs font-black text-gray-500 uppercase mb-2">Vertical Padding</label>
                             <select name="NavbarPaddingVertical" class="w-full px-3 py-2 text-sm border border-gray-200 rounded-lg">
                                 @{ string navPad = nav.PaddingVertical ?? "py-3"; }
-                                @foreach (var opt in new[] { ("py-2", "Small (py-2)"), ("py-3", "Medium (py-3)"), ("py-4", "Large (py-4)") })
+                                @foreach (var opt in new[] { ("py-2", "Small (py-2)"), ("py-3", "Medium (py-3)"), ("py-4", "Large (py-4)"), ("py-5", "Extra large (py-5)") })
                                 {
                                     <option value="@opt.Item1" selected="@(navPad == opt.Item1 ? "selected" : null)">@opt.Item2</option>
                                 }
@@ -311,6 +317,11 @@
                                 <input type="checkbox" name="FooterShowHorizontalLine" value="true"
                                        @(foot.ShowHorizontalLine ? "checked" : "") class="w-4 h-4" />
                                 <span class="text-sm">Horizontal line</span>
+                            </label>
+                            <label class="flex items-center gap-2">
+                                <input type="checkbox" name="FooterShowBuiltWith" value="true"
+                                       @(foot.ShowBuiltWith ? "checked" : "") class="w-4 h-4" />
+                                <span class="text-sm">Show &ldquo;Built with Brix&rdquo;</span>
                             </label>
                         </div>
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">

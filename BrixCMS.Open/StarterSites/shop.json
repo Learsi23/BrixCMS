@@ -1,0 +1,362 @@
+{
+  "siteName": "Fern & Clay",
+  "sample": true,
+  "colors": {
+    "background": "#FAF6F0",
+    "text": "#2A2723",
+    "footerBackground": "#24403A",
+    "footerText": "#E8EFEA"
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "description": "Handmade things for a calm home.",
+      "image": "/images/templates/shop/hero.svg",
+      "background": "#FAF6F0",
+      "font": "Poppins",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Title": "Made for calm homes",
+            "TitleColor": "#2A2723",
+            "TitleSize": "clamp(2.25rem, 5vw, 3rem)",
+            "Subtitle": "Small batches and natural materials.",
+            "SubtitleColor": "#5F5850",
+            "Background": "/images/templates/shop/hero.svg",
+            "BackgroundColor": "#EFE7DB",
+            "BackgroundPosition": "right center",
+            "OverlayColor": "#EFE7DB",
+            "OverlayOpacity": "0.35",
+            "TextAlign": "left",
+            "Height": "half-screen",
+            "ButtonText": "Shop now",
+            "ButtonUrl": "/products",
+            "ButtonColor": "#3F6153",
+            "ShowGridPattern": "false",
+            "TitleAlignment": "left",
+            "SubtitleAlignment": "left",
+            "ButtonsAlignment": "left"
+          }
+        },
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "Gap": "gap-8",
+            "PaddingY": "4rem",
+            "Title": "New this month",
+            "TitleColor": "#2A2723",
+            "TitleSize": "2rem"
+          },
+          "children": [
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/mug.svg",
+                  "Height": "300"
+                },
+                "Title": "Moss mug · €24",
+                "Description": "Stoneware, 30 cl. Dishwasher safe.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left",
+                "Badge": "New"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/vase.svg",
+                  "Height": "300"
+                },
+                "Title": "Terra vase · €48",
+                "Description": "Turned by hand. No two are the same.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/candle.svg",
+                  "Height": "300"
+                },
+                "Title": "Evening candle · €19",
+                "Description": "Soy wax and cedar. Burns for 40 hours.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left"
+              }
+            }
+          ]
+        },
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "PaddingY": "3rem",
+            "BackgroundColor": "#E6EDE7"
+          },
+          "children": [
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-hand-paper",
+                "LeftIconColor": "#3F6153",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "Made by hand",
+                "TitleColor": "#2A2723",
+                "Text": "Every piece comes from a small workshop.",
+                "TextColor": "#4B5563",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            },
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-leaf",
+                "LeftIconColor": "#3F6153",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "Natural materials",
+                "TitleColor": "#2A2723",
+                "Text": "Clay, cotton, oak and soy wax.",
+                "TextColor": "#4B5563",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            },
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-box",
+                "LeftIconColor": "#3F6153",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "Plastic-free parcels",
+                "TitleColor": "#2A2723",
+                "Text": "Packed in paper and cardboard.",
+                "TextColor": "#4B5563",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            }
+          ]
+        },
+        {
+          "type": "NewsletterBlock",
+          "data": {
+            "Heading": "Be first to see new pieces",
+            "Subtitle": "One email a month. No spam.",
+            "ButtonLabel": "Subscribe",
+            "BackgroundColor": "#FAF6F0",
+            "ButtonColor": "#3F6153"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Products",
+      "slug": "products",
+      "description": "Mugs, vases, candles and more.",
+      "image": "/images/templates/shop/vase.svg",
+      "background": "#FAF6F0",
+      "font": "Poppins",
+      "blocks": [
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "Gap": "gap-8",
+            "PaddingY": "4rem",
+            "Title": "All products",
+            "TitleColor": "#2A2723",
+            "TitleSize": "2.5rem",
+            "Description": "Found something you like? Press Order and tell us which piece you want.",
+            "DescriptionColor": "#5F5850"
+          },
+          "children": [
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/mug.svg",
+                  "Height": "300"
+                },
+                "Title": "Moss mug · €24",
+                "Description": "Stoneware, 30 cl. Dishwasher safe.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left",
+                "Badge": "New"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/vase.svg",
+                  "Height": "300"
+                },
+                "Title": "Terra vase · €48",
+                "Description": "Turned by hand. No two are the same.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/candle.svg",
+                  "Height": "300"
+                },
+                "Title": "Evening candle · €19",
+                "Description": "Soy wax and cedar. Burns for 40 hours.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/tote.svg",
+                  "Height": "300"
+                },
+                "Title": "Market tote · €22",
+                "Description": "Heavy cotton, printed by hand.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/notebook.svg",
+                  "Height": "300"
+                },
+                "Title": "Field notebook · €16",
+                "Description": "160 blank pages that lie flat.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/shop/lamp.svg",
+                  "Height": "300"
+                },
+                "Title": "Bedside lamp · €89",
+                "Description": "Oak foot and linen shade.",
+                "ButtonText": "Order",
+                "TargetUrl": "/contact",
+                "AccentColor": "#3F6153",
+                "HoverColor": "#3F6153",
+                "TextAlign": "left"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Questions",
+      "slug": "questions",
+      "description": "Orders, delivery and returns.",
+      "image": "",
+      "background": "#FAF6F0",
+      "font": "Poppins",
+      "blocks": [
+        {
+          "type": "FAQBlock",
+          "data": {
+            "Title": "Good to know",
+            "TitleColor": "#2A2723",
+            "PaddingY": "4rem",
+            "IconColor": "#3F6153"
+          },
+          "children": [
+            {
+              "type": "AccordionItemBlock",
+              "data": {
+                "Question": "How do I order?",
+                "Answer": "Press Order on a product and write to us. We answer with the total price and how to pay."
+              }
+            },
+            {
+              "type": "AccordionItemBlock",
+              "data": {
+                "Question": "Where do you deliver?",
+                "Answer": "Write your delivery countries, prices and times here."
+              }
+            },
+            {
+              "type": "AccordionItemBlock",
+              "data": {
+                "Question": "Can I return something?",
+                "Answer": "Write your return rules here. Check which rules apply in your country."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contact",
+      "slug": "contact",
+      "description": "Order or ask a question.",
+      "image": "",
+      "background": "#FAF6F0",
+      "font": "Poppins",
+      "blocks": [
+        {
+          "type": "ContactFormBlock",
+          "data": {
+            "Title": "Order or ask a question",
+            "Text": "Send",
+            "Color": "#3F6153",
+            "HoverColor": "#3F6153"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -67,6 +67,22 @@ cd MyWebsite
 dotnet run
 ```
 
+**Starter sites.** Choose what your site begins with:
+
+```bash
+dotnet new brixcms -n MyWebsite --StarterSite restaurant
+```
+
+| Name | What you get |
+|---|---|
+| `blank` (default) | One welcome page to replace with your own |
+| `portfolio` | Work, about and contact pages |
+| `restaurant` | Menu with prices, opening hours and table requests |
+| `shop` | A product catalogue. Visitors order by message; there is no online payment |
+| `blog` | Articles, about page and newsletter |
+
+Texts and pictures are samples: change them in the admin panel. If you cloned the repo, set `"StarterSite"` in `appsettings.json` before the first run.
+
 ### Option B — clone the repo
 ```bash
 git clone https://github.com/Learsi23/BrixCMS
@@ -392,7 +408,7 @@ For Azure Sweden North (recommended for Swedish GDPR compliance), use the standa
 BrixCMS.Open/
 ├── Areas/Manager/          # Admin panel (login, pages, media, team, backup)
 ├── Components/             # Blazor components (chat UI, contact form, interactive blocks)
-├── Controllers/            # CMS, API, sitemap, landing
+├── Controllers/            # CMS, API, sitemap
 ├── Data/                   # EF Core context + entity models
 ├── Models/                 # 50+ block type definitions
 ├── Services/               # Auth, AI, PDF ingestion, email, encryption
@@ -444,6 +460,13 @@ BrixCMS Pro is in development and not available yet.
 ---
 
 ## Changelog
+
+### v1.6.0
+- **Starter sites**: blank, portfolio, restaurant, shop or blog. The old demo pages are gone
+- Site name in the menu (when there is no logo) and in the browser tab
+- "Built with Brix" in the footer can be turned off in Configuration
+- Fixed: a page called Home could be removed after a restart when another page was published
+- Fixed: Sticky, Shadow and other boxes in Configuration can be turned off
 
 ### v1.5.2
 - **Upgrade note**: pages now need the new `pages` permission. The owner has to grant it to existing team members under Security; until then they cannot edit pages

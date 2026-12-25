@@ -1,0 +1,116 @@
+{
+  "siteName": "My site",
+  "sample": false,
+  "colors": {
+    "background": "#FFFFFF",
+    "text": "#111827",
+    "footerBackground": "#F8FAFC",
+    "footerText": "#475569"
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "description": "A new website made with Brix.",
+      "image": "",
+      "background": "#FFFFFF",
+      "font": "",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Title": "Your site is ready 🎉",
+            "TitleColor": "#111827",
+            "Subtitle": "Change this page, or build your own, in the admin panel.",
+            "SubtitleColor": "#475569",
+            "BackgroundColor": "#EEF2FF",
+            "Height": "half-screen",
+            "ButtonText": "Open the admin panel",
+            "ButtonUrl": "/Manager",
+            "ButtonColor": "#4F46E5",
+            "ShowGridPattern": "false"
+          }
+        },
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "PaddingY": "4rem",
+            "BackgroundColor": "#F8FAFC",
+            "Title": "Three first steps",
+            "TitleColor": "#111827",
+            "TitleSize": "2rem",
+            "HeaderTextAlign": "center"
+          },
+          "children": [
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-pen",
+                "LeftIconColor": "#4F46E5",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "1. Edit this page",
+                "TitleColor": "#111827",
+                "Text": "In the admin panel, open Pages, edit Home and click any block to change its text, colors and pictures.",
+                "TextColor": "#4B5563",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            },
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-palette",
+                "LeftIconColor": "#EC4899",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "2. Add your name",
+                "TitleColor": "#111827",
+                "Text": "Set your name, logo, menu and footer in Configuration.",
+                "TextColor": "#4B5563",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            },
+            {
+              "type": "IconCardBlock",
+              "data": {
+                "IconPosition": "left",
+                "LeftIconClass": "fas fa-plus",
+                "LeftIconColor": "#22C55E",
+                "LeftIconFaSize": "1.5rem",
+                "Title": "3. Create a page",
+                "TitleColor": "#111827",
+                "Text": "Add a page and build it with more than 50 blocks: gallery, contact form, map, chat and more.",
+                "TextColor": "#4B5563",
+                "TextSize": "1rem",
+                "BackgroundColor": "#FFFFFF",
+                "BorderRadius": "16px",
+                "Padding": "1.5rem"
+              }
+            }
+          ]
+        },
+        {
+          "type": "CTABannerBlock",
+          "data": {
+            "Title": "Made with Brix",
+            "Subtitle": "Free and open source, by Brix Studio. Questions or ideas? Write to hej@brixstudiolabs.com",
+            "BackgroundColor": "#312E81",
+            "BackgroundColor2": "#4F46E5",
+            "PaddingY": "4rem",
+            "Btn1Text": "⭐ Star on GitHub",
+            "Btn1Url": "https://github.com/Learsi23/BrixCMS",
+            "Btn2Text": "Brix Studio",
+            "Btn2Url": "https://brixstudiolabs.com"
+          }
+        }
+      ]
+    }
+  ]
+}

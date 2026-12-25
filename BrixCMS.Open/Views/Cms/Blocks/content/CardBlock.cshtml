@@ -47,7 +47,7 @@
             position:relative;
             border:1px solid #f0f0f0;">
 
-    <a href="@targetUrl" class="block" style="text-decoration:none; color:inherit; @(isHorizontal ? "display:flex; flex:1;" : "")">
+    <a href="@(string.IsNullOrEmpty(targetUrl) ? null : targetUrl)" class="block" style="text-decoration:none; color:inherit; @(isHorizontal ? "display:flex; flex:1;" : "")">
         @if (!isOverlay)
         {
             @* Imagen destacada *@
@@ -103,13 +103,16 @@
     </a>
 
     @* Bot�n de acci�n *@
+    @if (!string.IsNullOrWhiteSpace(Model.ButtonText?.Value))
+    {
     <div style="padding:0 1rem 1rem 1rem; position:relative; text-align:@textAlign; @(isHorizontal ? "flex:0 0 100%;" : "")">
         <a href="@RichText.SafeUrl(targetUrl)" class="brix-card-btn inline-block text-center @(textAlign == "center" ? "w-full" : "") font-semibold transition-all"
                 style="--brix-card-accent:@accent; --brix-card-hover:@hover; text-decoration:none; color:@btnTextColor; border:@btnBorder; border-radius:@btnRadius; padding:@btnPadding; cursor:pointer;">
-            <span>@(Model.ButtonText?.Value ?? "Comprar")</span>
+            <span>@Model.ButtonText.Value</span>
             <i class="fas fa-arrow-right" style="margin-left:0.5rem; font-size:0.75rem;"></i>
         </a>
     </div>
+    }
 </div>
 
 @* Estilos responsivos *@

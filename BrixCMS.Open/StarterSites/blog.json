@@ -1,0 +1,487 @@
+{
+  "siteName": "Slow Trails",
+  "sample": true,
+  "colors": {
+    "background": "#FFFBF5",
+    "text": "#241C30",
+    "footerBackground": "#241C30",
+    "footerText": "#EDE6F0"
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "description": "Notes from long walks.",
+      "image": "/images/templates/blog/hero.svg",
+      "background": "#FFFBF5",
+      "font": "Merriweather",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Title": "Notes from long walks",
+            "TitleSize": "clamp(2.25rem, 6vw, 3.75rem)",
+            "Subtitle": "Routes, gear and quiet mornings, at walking speed.",
+            "Background": "/images/templates/blog/hero.svg",
+            "BackgroundPosition": "center",
+            "OverlayColor": "#241C30",
+            "OverlayOpacity": "0.45",
+            "Height": "half-screen",
+            "ButtonText": "Read the blog",
+            "ButtonUrl": "/blog",
+            "ButtonColor": "#FBD9A5",
+            "ButtonTextColor": "#241C30",
+            "ShowGridPattern": "false"
+          }
+        },
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "3",
+            "Gap": "gap-8",
+            "PaddingY": "4rem",
+            "Title": "Latest posts",
+            "TitleColor": "#241C30",
+            "TitleSize": "2rem",
+            "HeaderTextAlign": "center"
+          },
+          "children": [
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/blog/first-light.svg",
+                  "Height": "240"
+                },
+                "Title": "First light on the ridge",
+                "Description": "Why it is worth getting up at four in the morning.",
+                "ButtonText": "Read",
+                "TargetUrl": "/blog/first-light",
+                "AccentColor": "#6B4560",
+                "HoverColor": "#6B4560",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/blog/packing-light.svg",
+                  "Height": "240"
+                },
+                "Title": "Packing light for three days",
+                "Description": "The short list that fits in one small backpack.",
+                "ButtonText": "Read",
+                "TargetUrl": "/blog/packing-light",
+                "AccentColor": "#6B4560",
+                "HoverColor": "#6B4560",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/blog/night-lake.svg",
+                  "Height": "240"
+                },
+                "Title": "A night by the lake",
+                "Description": "Stars, silence and a very small tent.",
+                "ButtonText": "Read",
+                "TargetUrl": "/blog/night-lake",
+                "AccentColor": "#6B4560",
+                "HoverColor": "#6B4560",
+                "TextAlign": "left"
+              }
+            }
+          ]
+        },
+        {
+          "type": "NewsletterBlock",
+          "data": {
+            "Heading": "New posts by email",
+            "Subtitle": "One letter when there is something new. No spam.",
+            "ButtonLabel": "Subscribe",
+            "BackgroundColor": "#F6E7DC",
+            "ButtonColor": "#6B4560"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Blog",
+      "slug": "blog",
+      "description": "All posts.",
+      "image": "/images/templates/blog/hero.svg",
+      "background": "#FFFBF5",
+      "font": "Merriweather",
+      "blocks": [
+        {
+          "type": "GridColumn",
+          "data": {
+            "MaxColumns": "2",
+            "Gap": "gap-8",
+            "PaddingY": "4rem",
+            "Title": "All posts",
+            "TitleColor": "#241C30",
+            "TitleSize": "2rem",
+            "HeaderTextAlign": "center"
+          },
+          "children": [
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/blog/first-light.svg",
+                  "Height": "240"
+                },
+                "Title": "First light on the ridge",
+                "Description": "Why it is worth getting up at four in the morning.",
+                "ButtonText": "Read",
+                "TargetUrl": "/blog/first-light",
+                "AccentColor": "#6B4560",
+                "HoverColor": "#6B4560",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/blog/packing-light.svg",
+                  "Height": "240"
+                },
+                "Title": "Packing light for three days",
+                "Description": "The short list that fits in one small backpack.",
+                "ButtonText": "Read",
+                "TargetUrl": "/blog/packing-light",
+                "AccentColor": "#6B4560",
+                "HoverColor": "#6B4560",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/blog/night-lake.svg",
+                  "Height": "240"
+                },
+                "Title": "A night by the lake",
+                "Description": "Stars, silence and a very small tent.",
+                "ButtonText": "Read",
+                "TargetUrl": "/blog/night-lake",
+                "AccentColor": "#6B4560",
+                "HoverColor": "#6B4560",
+                "TextAlign": "left"
+              }
+            },
+            {
+              "type": "CardBlock",
+              "data": {
+                "Image": {
+                  "Value": "/images/templates/blog/coast.svg",
+                  "Height": "240"
+                },
+                "Title": "Along the coast",
+                "Description": "An easy path with the sea on one side all day.",
+                "ButtonText": "Read",
+                "TargetUrl": "/blog/coast",
+                "AccentColor": "#6B4560",
+                "HoverColor": "#6B4560",
+                "TextAlign": "left"
+              }
+            }
+          ]
+        },
+        {
+          "type": "NewsletterBlock",
+          "data": {
+            "Heading": "New posts by email",
+            "Subtitle": "One letter when there is something new. No spam.",
+            "ButtonLabel": "Subscribe",
+            "BackgroundColor": "#F6E7DC",
+            "ButtonColor": "#6B4560"
+          }
+        }
+      ]
+    },
+    {
+      "title": "About",
+      "slug": "about",
+      "description": "Who writes here.",
+      "image": "",
+      "background": "#FFFBF5",
+      "font": "Merriweather",
+      "blocks": [
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "48px"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "About this blog",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "Slow Trails is a sample blog. Use this page to tell readers who you are, what you write about and how often.<br><br>A good about page is short: one photo, three paragraphs and a way to contact you.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "ContactFormBlock",
+          "data": {
+            "Title": "Say hello",
+            "Text": "Send",
+            "Color": "#6B4560",
+            "HoverColor": "#6B4560"
+          }
+        }
+      ]
+    },
+    {
+      "title": "First light on the ridge",
+      "slug": "first-light",
+      "parent": "blog",
+      "description": "Why it is worth getting up at four in the morning.",
+      "image": "/images/templates/blog/first-light.svg",
+      "background": "#FFFBF5",
+      "font": "Merriweather",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Background": "/images/templates/blog/first-light.svg",
+            "BackgroundPosition": "center",
+            "OverlayOpacity": "0.45",
+            "Height": "half-screen",
+            "ShowGridPattern": "false",
+            "Title": "First light on the ridge",
+            "Subtitle": "Why it is worth getting up at four in the morning.",
+            "OverlayColor": "#241C30"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "24px"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "The alarm is the hard part",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "The path was dark and the grass was wet. For the first hour I only saw the small circle of my lamp.<br><br>Then the sky turned blue, and the hills appeared one after the other.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "What I brought",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "A warm layer, a thermos and nothing else. The less you carry, the easier it is to stop and look.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "64px"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Packing light for three days",
+      "slug": "packing-light",
+      "parent": "blog",
+      "description": "The short list that fits in one small backpack.",
+      "image": "/images/templates/blog/packing-light.svg",
+      "background": "#FFFBF5",
+      "font": "Merriweather",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Background": "/images/templates/blog/packing-light.svg",
+            "BackgroundPosition": "center",
+            "OverlayOpacity": "0.45",
+            "Height": "half-screen",
+            "ShowGridPattern": "false",
+            "Title": "Packing light for three days",
+            "Subtitle": "The short list that fits in one small backpack.",
+            "OverlayColor": "#241C30"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "24px"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "Start with what you wear",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "Lay everything out on the floor. Then put half of it back in the wardrobe.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "One of each",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "One pot, one spoon, one warm sweater. If something breaks, you will solve it, and you will have a story to tell.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "64px"
+          }
+        }
+      ]
+    },
+    {
+      "title": "A night by the lake",
+      "slug": "night-lake",
+      "parent": "blog",
+      "description": "Stars, silence and a very small tent.",
+      "image": "/images/templates/blog/night-lake.svg",
+      "background": "#FFFBF5",
+      "font": "Merriweather",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Background": "/images/templates/blog/night-lake.svg",
+            "BackgroundPosition": "center",
+            "OverlayOpacity": "0.45",
+            "Height": "half-screen",
+            "ShowGridPattern": "false",
+            "Title": "A night by the lake",
+            "Subtitle": "Stars, silence and a very small tent.",
+            "OverlayColor": "#241C30"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "24px"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "Choosing the spot",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "Look for flat ground, some shelter from the wind and a little distance to the water. Check the local rules first.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "After sunset",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "Leave the phone in the tent. After twenty minutes your eyes get used to the dark, and the sky fills with stars.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "64px"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Along the coast",
+      "slug": "coast",
+      "parent": "blog",
+      "description": "An easy path with the sea on one side all day.",
+      "image": "/images/templates/blog/coast.svg",
+      "background": "#FFFBF5",
+      "font": "Merriweather",
+      "blocks": [
+        {
+          "type": "HeroBlock",
+          "data": {
+            "Background": "/images/templates/blog/coast.svg",
+            "BackgroundPosition": "center",
+            "OverlayOpacity": "0.45",
+            "Height": "half-screen",
+            "ShowGridPattern": "false",
+            "Title": "Along the coast",
+            "Subtitle": "An easy path with the sea on one side all day.",
+            "OverlayColor": "#241C30"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "24px"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "A walk for everyone",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "There are no big climbs here. The path follows the cliffs, passes a lighthouse and ends on a wide beach.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "TextBlock",
+          "data": {
+            "Title": "When to go",
+            "TitleColor": "#241C30",
+            "TitleSize": "1.5rem",
+            "Body": "Early autumn is best. The water is still warm and the path is quiet.",
+            "BodyColor": "#3F3849",
+            "BodySize": "1.125rem",
+            "Padding": "1.25rem max(1.5rem, calc(50% - 22rem))"
+          }
+        },
+        {
+          "type": "SpacerBlock",
+          "data": {
+            "Height": "64px"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -34,7 +34,7 @@
         else if (!string.IsNullOrEmpty(item.CustomUrl))
         {
             var slugFromUrl = item.CustomUrl.TrimStart('/').Split('/')[0].Split('?')[0].Split('#')[0];
-            if (!string.IsNullOrEmpty(slugFromUrl))
+            if (!string.IsNullOrEmpty(slugFromUrl) || item.CustomUrl == "/")
                 handledSlugs.Add(slugFromUrl.ToLowerInvariant());
         }
     }
@@ -50,6 +50,10 @@
                 <img src="@logoUrl" alt="@(Model.LogoAltText ?? "Logo")"
                      style="width: @(Model.LogoWidth ?? "150px"); height: auto;" />
             </a>
+        }
+        else if (!string.IsNullOrWhiteSpace(Model.SiteName))
+        {
+            <a href="@(Model.LogoLink ?? "/")" data-enhance-nav="false" class="text-xl font-bold" style="color: @Model.TextColor;">@Model.SiteName</a>
         }
 
         @* ── Desktop menu ── *@

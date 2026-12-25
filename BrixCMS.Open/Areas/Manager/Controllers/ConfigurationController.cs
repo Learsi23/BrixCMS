@@ -93,6 +93,7 @@ public class ConfigurationController : Controller
 
         siteSettings.Navbar = new NavbarSettings
         {
+            SiteName        = model.NavbarSiteName        ?? "",
             BackgroundColor = model.NavbarBackgroundColor ?? "#ffffff",
             TextColor       = model.NavbarTextColor       ?? "#000000",
             Logo            = model.NavbarLogo            ?? "",
@@ -123,6 +124,7 @@ public class ConfigurationController : Controller
             CompanyName           = model.CompanyName                 ?? "",
             CompanyNumber         = model.CompanyNumber               ?? "",
             CopyrightText         = model.CopyrightText               ?? "All rights reserved",
+            ShowBuiltWith         = model.FooterShowBuiltWith,
             ShowHorizontalLine    = model.FooterShowHorizontalLine,
             PaddingVertical       = model.FooterPaddingVertical       ?? "py-6",
             ColumnsGap            = model.FooterColumnsGap            ?? "gap-8",
@@ -583,16 +585,18 @@ public class PdfFileInfo
     };
 }
 
+// The browser sends nothing for an unticked box, so the bool properties must default to false.
 public class SiteSettingsViewModel
 {
+    public string? NavbarSiteName { get; set; }
     public string? NavbarBackgroundColor { get; set; }
     public string? NavbarTextColor { get; set; }
     public string? NavbarLogo { get; set; }
     public string? NavbarLogoAltText { get; set; }
     public string? NavbarLogoWidth { get; set; }
     public string? NavbarLogoLink { get; set; }
-    public bool NavbarIsSticky { get; set; } = true;
-    public bool NavbarHasShadow { get; set; } = true;
+    public bool NavbarIsSticky { get; set; }
+    public bool NavbarHasShadow { get; set; }
     public string? NavbarPaddingVertical { get; set; }
     public List<MenuItemConfig>? MenuItems { get; set; }
 
@@ -608,11 +612,12 @@ public class SiteSettingsViewModel
     public bool FooterShowSocialMediaColumn { get; set; }
     public string? FooterSocialMediaColumnTitle { get; set; }
     public List<SocialMediaConfig>? SocialMedia { get; set; }
-    public bool FooterShowCopyrightRow { get; set; } = true;
+    public bool FooterShowCopyrightRow { get; set; }
     public string? CompanyName { get; set; }
     public string? CompanyNumber { get; set; }
     public string? CopyrightText { get; set; }
-    public bool FooterShowHorizontalLine { get; set; } = true;
+    public bool FooterShowBuiltWith { get; set; }
+    public bool FooterShowHorizontalLine { get; set; }
     public string? FooterPaddingVertical { get; set; }
     public string? FooterColumnsGap { get; set; }
 }

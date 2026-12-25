@@ -7,7 +7,18 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BrixCMS - @ViewData["Title"]</title>
+    @{
+        // "Menu - Casa Limon": the page and the site name from Configuration.
+        var siteName = "";
+        try
+        {
+            var siteJson = _db.SiteConfig.Where(c => c.Key == "site").Select(c => c.JsonData).FirstOrDefault();
+            siteName = System.Text.Json.JsonSerializer.Deserialize<BrixCMS.Open.Models.SiteSettings>(siteJson ?? "{}",
+                new System.Text.Json.JsonSerializerOptions { PropertyNameCaseInsensitive = true })?.Navbar?.SiteName ?? "";
+        }
+        catch (System.Text.Json.JsonException) { }
+    }
+    <title>@ViewData["Title"]@(siteName == "" ? "" : " - " + siteName)</title>
 
   
     <link rel="icon" type="image/png" href="~/favicon.png" />
@@ -18,7 +29,7 @@
         <meta name="twitter:description" content="@ViewData["MetaDescription"]" />
     }
     @{
-        var ogTitle = ViewData["OgTitle"] as string ?? ViewData["Title"] as string ?? "BrixCMS";
+        var ogTitle = ViewData["OgTitle"] as string ?? ViewData["Title"] as string ?? "";
         var ogImage = ViewData["OgImage"] as string ?? "";
         var ogUrl   = $"{Context.Request.Scheme}://{Context.Request.Host}{Context.Request.Path}";
     }

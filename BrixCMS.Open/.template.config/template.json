@@ -50,6 +50,21 @@
       "replaces": "net10.0",
       "defaultValue": "net10.0"
     },
+    "StarterSite": {
+      "type": "parameter",
+      "displayName": "Starter site",
+      "description": "The pages your new site starts with",
+      "datatype": "choice",
+      "choices": [
+        { "choice": "blank", "displayName": "Blank", "description": "A welcome page to replace with your own" },
+        { "choice": "portfolio", "displayName": "Portfolio", "description": "Show your work and get in touch" },
+        { "choice": "restaurant", "displayName": "Restaurant", "description": "Menu, opening hours and contact" },
+        { "choice": "shop", "displayName": "Shop", "description": "A product catalogue with orders by message" },
+        { "choice": "blog", "displayName": "Blog", "description": "Posts, about page and newsletter" }
+      ],
+      "replaces": "BRIX_STARTER_SITE_PLACEHOLDER",
+      "defaultValue": "blank"
+    },
     "UserSecretsId": {
       "type": "generated",
       "generator": "guid",
