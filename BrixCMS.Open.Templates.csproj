@@ -6,7 +6,7 @@
     <PackageId>BrixCMS.Open.Templates</PackageId>
     <Title>BrixCMS Open — .NET 10 CMS Template (Blazor, Headless, AI)</Title>
     <Authors>Lear23</Authors>
-    <Copyright>Copyright © 2025 BrixCMS Contributors</Copyright>
+    <Copyright>Copyright © 2025-2026 BrixCMS Contributors</Copyright>
     <Description>dotnet new template for BrixCMS — a free, open-source, block-based CMS for ASP.NET Core 10.
 
 ✅ Starter sites: blank, portfolio, restaurant, shop or blog
@@ -39,7 +39,30 @@ Docs: https://github.com/Learsi23/BrixCMS</Description>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Learsi23/BrixCMS</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageReleaseNotes>v1.6.0 — Starter sites: begin with a blank, portfolio, restaurant, shop or blog site (--StarterSite). The old demo pages are gone. Site name in the menu and in the browser tab. Fixed: a page called Home could be removed after a restart; Sticky, Shadow and other boxes in Configuration can be turned off. v1.5.2 — Security release: the package no longer contains a .git folder; new "pages" permission (existing members need it granted by the owner under Security); script injection fixed in the Card, Countdown, Video, Tabs, Hero, Full Column and Grid Column blocks; the first admin gets a random one-time password printed to the startup log instead of a fixed one. v1.5.0 — Live text editing: double-click any highlighted text on the live preview to edit it in place, saved in the background. Device preview (Desktop/Tablet/Mobile) via a real iframe so responsive breakpoints re-trigger. Automatic page version history with one-click restore. Merged CardBlock + MultiCard into one flexible card block with horizontal/overlay layouts. Refreshed the block showcase to list all 50+ blocks. v1.4.0 — Navbar auto-shows published top-level pages alongside configured menu items with dropdown children support; seed items auto-clear on first real page publish. Fixed 404 on root URL. Fixed admin anti-forgery token rendering. Improved route ordering (CMS before Blazor). v1.2.3 — Fix custom icon in Visual Studio New Project dialog (iconFile in .template.config). v1.2.2 — AiClientFactory, EncryptionService, ApiKey model, PDF chunking, GitHub star banner. v1.2.1 — Auto-generate EncryptionKey. v1.2.0 — Gemini cloud AI, Headless REST API, 45+ blocks.</PackageReleaseNotes>
+    <PackageReleaseNotes>What's new in 1.6.0
+
+STARTER SITES: choose what your new site begins with
+  dotnet new brixcms -n MyWebsite --StarterSite restaurant
+
+  blank       one welcome page to replace with your own (default)
+  portfolio   work, about and contact pages
+  restaurant  menu with prices, opening hours and table requests
+  shop        product catalogue, orders by message (no online payment)
+  blog        articles, about page and newsletter
+
+Then: cd MyWebsite, dotnet run, and open /Manager. The console shows your one-time password the first time. Texts and pictures are samples: change them in the admin panel.
+
+ALSO NEW
+- The old demo pages are gone
+- Site name in the menu and in the browser tab
+- "Built with Brix" in the footer, which you can turn off in Configuration
+
+FIXED
+- A page called Home could be removed after a restart when another page was published
+- Sticky, Shadow and other boxes in Configuration can be turned off
+
+Existing sites keep their pages, menu and settings.
+All versions: https://github.com/Learsi23/BrixCMS#changelog</PackageReleaseNotes>
     <!-- Minimal target — no code is compiled, only content is packed -->
     <TargetFramework>net10.0</TargetFramework>
     <IncludeContentInPack>true</IncludeContentInPack>
