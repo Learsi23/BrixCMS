@@ -76,6 +76,10 @@ Open https://localhost:5001 — your site is running.
 Admin panel: https://localhost:5001/Manager
 First login: admin@brix.com with the one-time password printed in the console the first time the site starts. You choose your own right after.
 
+Lost the password? Stop the site, start it once with a temporary one, sign in with it and choose your own:
+
+dotnet run -- --AdminRecoveryPassword NewPassword
+
 AI Chatbot Setup
 BrixCMS.Open supports two AI modes: local (Ollama, free, zero data leaves your server) and cloud (Gemini — BYOK). You can switch between them from the admin panel at Configuration → Chatbot & Security, no code changes needed.
 

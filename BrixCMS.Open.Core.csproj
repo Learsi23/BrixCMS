@@ -38,7 +38,7 @@
 
     <!-- NuGet package metadata -->
     <PackageId>BrixCMS.Open.Core</PackageId>
-    <PackageVersion>1.6.0</PackageVersion>
+    <PackageVersion>1.6.1</PackageVersion>
     <Title>BrixCMS Open — Headless CMS Core Library for ASP.NET Core 10</Title>
     <Authors>Lear23</Authors>
     <Copyright>Copyright © 2025-2026 BrixCMS Contributors</Copyright>
@@ -83,7 +83,10 @@ GitHub: https://github.com/Learsi23/BrixCMS</Description>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Learsi23/BrixCMS</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageReleaseNotes>What's new in 1.6.0
+    <PackageReleaseNotes>What's new in 1.6.1
+- The first login (email and password) is printed more clearly
+
+What's new in 1.6.0
 
 - New sites start with one welcome page instead of the old demo pages
 - New settings: site name, and a "Built with Brix" footer link that can be turned off

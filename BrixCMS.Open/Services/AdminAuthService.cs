@@ -60,11 +60,20 @@ public class AdminAuthService
     /// <summary>Prints the one-time password. This is the only place it is ever shown.</summary>
     public static void LogInitialOwner(ILogger logger, string email, string password)
     {
-        logger.LogWarning("==========================================================");
-        logger.LogWarning("ADMIN CREATED — email: {Email}  /  one-time password: {Password}", email, password);
-        logger.LogWarning("Sign in at /admin/manager now; you will be asked to choose your own password.");
-        logger.LogWarning("Lost it? Set AdminRecoveryPassword in the configuration and restart.");
-        logger.LogWarning("==========================================================");
+        // One message, so nothing else is printed between its lines.
+        logger.LogWarning("""
+
+            ==========================================================
+              YOUR FIRST LOGIN  -  save it now, it is shown only once
+
+              Page:      /admin/manager
+              Email:     {Email}
+              Password:  {Password}
+
+              You choose your own password when you sign in.
+              Lost it?   dotnet run -- --AdminRecoveryPassword NewPassword
+            ==========================================================
+            """, email, password);
     }
 
     public static bool VerifyPassword(string password, string hash, string salt)

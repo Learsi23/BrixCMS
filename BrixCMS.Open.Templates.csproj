@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <PackageType>Template</PackageType>
-    <PackageVersion>1.6.0</PackageVersion>
+    <PackageVersion>1.6.1</PackageVersion>
     <PackageId>BrixCMS.Open.Templates</PackageId>
     <Title>BrixCMS Open — .NET 10 CMS Template (Blazor, Headless, AI)</Title>
     <Authors>Lear23</Authors>
@@ -39,7 +39,13 @@ Docs: https://github.com/Learsi23/BrixCMS</Description>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Learsi23/BrixCMS</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageReleaseNotes>What's new in 1.6.0
+    <PackageReleaseNotes>What's new in 1.6.1
+- The first login (email and password) is easy to find in the console
+- The sign-in page explains how to get in, or how to set a new password:
+  dotnet run -- --AdminRecoveryPassword NewPassword
+- Missing pages show a proper "Page not found" page with status 404
+
+What's new in 1.6.0
 
 STARTER SITES: choose what your new site begins with
   dotnet new brixcms -n MyWebsite --StarterSite restaurant

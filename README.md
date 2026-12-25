@@ -96,6 +96,12 @@ Open `https://localhost:5001` — your site is running.
 Admin panel: `https://localhost:5001/Manager`  
 First login: `admin@brix.com` with the one-time password printed in the console the first time the site starts. You choose your own right after.
 
+Lost the password? Stop the site, start it once with a temporary one, sign in with it and choose your own:
+
+```bash
+dotnet run -- --AdminRecoveryPassword NewPassword
+```
+
 > ⚠️ **Don't `dotnet add package BrixCMS.Open.Core` expecting the admin panel.** That package is headless-only — DbContext, services and the Content API, with no MVC Controllers or Razor Views — so `/Manager` (and any `MapBrixCmsAdmin()` route) will 404 if it's the only BrixCMS package in your project. Use Option A or B above for the full CMS with the visual admin panel; reach for `BrixCMS.Open.Core` only if you're embedding the headless engine into an app that brings its own admin UI.
 
 ---
@@ -461,6 +467,10 @@ BrixCMS Pro is in development and not available yet.
 ---
 
 ## Changelog
+
+### v1.6.1
+- The first login is easy to find in the console, and the sign-in page explains how to get in or set a new password
+- Missing pages show a proper "Page not found" page with status 404
 
 ### v1.6.0
 - **Starter sites**: blank, portfolio, restaurant, shop or blog. The old demo pages are gone

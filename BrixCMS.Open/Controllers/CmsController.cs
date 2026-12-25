@@ -21,7 +21,7 @@ public class CmsController : Controller
                 .FirstOrDefaultAsync();
 
             if (home == null)
-                return Content("No published pages yet.");
+                return Missing("This site has no pages yet");
 
             if (string.IsNullOrEmpty(home.Slug))
             {
@@ -37,8 +37,8 @@ public class CmsController : Controller
 
         var page = await _db.Pages.ResolveByPathAsync(slug);
 
-        if (page == null) return Content($"Page '{slug}' not found.");
-        if (!page.IsPublished) return Content($"The page '{slug}' exists but is not published.");
+        // An unpublished page looks the same as a missing one: visitors need not know it exists.
+        if (page == null || !page.IsPublished) return Missing("Page not found");
 
         page.Blocks = await _db.Blocks
             .Where(b => b.PageId == page.Id)
@@ -56,5 +56,12 @@ public class CmsController : Controller
         await _db.SaveChangesAsync();
 
         return View(page);
+    }
+
+    private ViewResult Missing(string title)
+    {
+        ViewData["Title"] = title;
+        Response.StatusCode = StatusCodes.Status404NotFound;
+        return View("NotFound");
     }
 }

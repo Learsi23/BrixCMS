@@ -119,6 +119,14 @@
                     Sign In
                 </button>
             </form>
+
+            <details class="mt-6 text-sm text-slate-400">
+                <summary class="cursor-pointer text-center hover:text-slate-200">First time here, or lost your password?</summary>
+                <p class="mt-3">The first login is shown in the console window where the site was started, the first time it runs.</p>
+                <p class="mt-3">To set a new password, stop the site and start it once with:</p>
+                <code class="mt-2 block rounded-lg bg-black/30 p-3 text-xs text-slate-200 break-words">dotnet run -- --AdminRecoveryPassword NewPassword</code>
+                <p class="mt-3">Sign in with it, and you will choose your own.</p>
+            </details>
         </div>
 
         <p class="text-center text-slate-700 text-xs mt-6 font-medium">
